@@ -38,7 +38,7 @@
 ### 📊 Lenguajes más usados
  
 <a href="https://github.com/RodrigoAlv4?tab=repositories">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodrigoAlv4&layout=compact&theme=github_dark&hide_border=true" alt="Lenguajes más usados de RodrigoAlv4" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodrigoAlv4&layout=donut&theme=github_dark&hide_border=true" alt="Lenguajes más usados de RodrigoAlv4" />
 </a>
  
 ### 📫 Contacto
